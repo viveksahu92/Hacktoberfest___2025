@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Random Quote Widget</title>
+<style>
+  body{font-family:Arial;text-align:center;padding:40px;background:#f7fbff}
+  #card{display:inline-block;padding:20px;border-radius:10px;box-shadow:0 6px 18px rgba(10,20,40,0.08);background:#fff}
+  button{margin-top:12px;padding:8px 12px;border:none;border-radius:8px;cursor:pointer;background:#0366d6;color:#fff}
+</style>
+</head>
+<body>
+  <div id="card">
+    <div id="quote">Click below for a quote ☺️</div>
+    <button onclick="newQuote()">New Quote</button>
+  </div>
+
+<script>
+const quotes=[
+  "Small steps every day lead to big results.",
+  "Be curious, not judgemental. — Walt Whitman",
+  "Code. Commit. Repeat.",
+  "Open source + community = ❤️"
+];
+function newQuote(){
+  const q = quotes[Math.floor(Math.random()*quotes.length)];
+  document.getElementById('quote').innerText = q;
+}
+</script>
+</body>
+</html>
